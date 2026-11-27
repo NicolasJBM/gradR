@@ -843,7 +843,8 @@ grading_server <- function(id, selected_intake, course_data, course_paths){
           selected_answers()$test[1], "/6_answers/text/",
           selected_answers()$version[1], "-",
           selected_answers()$intake[1], "-",
-          selected_answers()$studentid[1],".txt"
+          selected_answers()$studentid[1], "-",
+          selected_answers()$end[1],".txt"
         ) |>
           stringr::str_replace_all(" ", "_")
         
